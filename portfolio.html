@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — Lavori</title>
+    <meta name="description" content="Selezione di lavori e progetti." />
+    <style>
+      :root { color-scheme: light; }
+      body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.5; color: #111; background: #fff; }
+      header { border-bottom: 1px solid #eee; background: #fff; position: sticky; top: 0; }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 16px; }
+      nav { display: flex; gap: 12px; flex-wrap: wrap; }
+      nav a { text-decoration: none; color: #111; padding: 8px 10px; border-radius: 10px; }
+      nav a[aria-current="page"] { background: #111; color: #fff; }
+      main { padding: 24px 0 48px; }
+      .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+      .card { border: 1px solid #eee; border-radius: 16px; padding: 14px; background: #fafafa; }
+      .meta { color: #555; font-size: 14px; margin: 6px 0 0; }
+      a { color: inherit; }
+      footer { border-top: 1px solid #eee; color: #555; }
+    </style>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <nav aria-label="Navigazione principale">
+          <a href="index.html">Home</a>
+          <a href="bio.html">Bio</a>
+          <a href="portfolio.html" aria-current="page">Portfolio</a>
+          <a href="contatti.html">Contatti</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <h1 style="margin:0 0 12px;">Portfolio</h1>
+      <p style="margin:0 0 18px; color:#444;">
+        Una selezione di lavori. Ogni scheda rimanda a una pagina dedicata con obiettivo, processo e risultato.
+      </p>
+
+      <section class="grid" aria-label="Elenco lavori">
+        <article class="card">
+          <h2 style="margin:0 0 6px;"><a href="lavoro-1.html">Lavoro 1 — [Titolo]</a></h2>
+          <p style="margin:0;">[Breve descrizione del progetto in 1–2 righe.]</p>
+          <p class="meta"><strong>Ruolo:</strong> [Ruolo] · <strong>Anno:</strong> [2026]</p>
+        </article>
+
+        <article class="card">
+          <h2 style="margin:0 0 6px;"><a href="lavoro-2.html">Lavoro 2 — [Titolo]</a></h2>
+          <p style="margin:0;">[Breve descrizione del progetto in 1–2 righe.]</p>
+          <p class="meta"><strong>Ruolo:</strong> [Ruolo] · <strong>Anno:</strong> [2026]</p>
+        </article>
+
+        <article class="card">
+          <h2 style="margin:0 0 6px;"><a href="lavoro-3.html">Lavoro 3 — [Titolo]</a></h2>
+          <p style="margin:0;">[Breve descrizione del progetto in 1–2 righe.]</p>
+          <p class="meta"><strong>Ruolo:</strong> [Ruolo] · <strong>Anno:</strong> [2026]</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <small>© <span id="year"></span> [Nome Cognome].</small>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — Home</title>
+    <meta name="description" content="Sito portfolio personale: bio, lavori, contatti." />
+    <style>
+      :root { color-scheme: light; }
+      body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.5; color: #111; background: #fff; }
+      header { border-bottom: 1px solid #eee; background: #fff; position: sticky; top: 0; }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 16px; }
+      nav { display: flex; gap: 12px; flex-wrap: wrap; }
+      nav a { text-decoration: none; color: #111; padding: 8px 10px; border-radius: 10px; }
+      nav a[aria-current="page"] { background: #111; color: #fff; }
+      main { padding: 24px 0 48px; }
+      .hero { display: grid; gap: 14px; padding: 18px; border: 1px solid #eee; border-radius: 16px; background: #fafafa; }
+      .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 18px; }
+      .card { border: 1px solid #eee; border-radius: 16px; padding: 14px; background: #fff; }
+      .card a { color: inherit; }
+      footer { border-top: 1px solid #eee; color: #555; }
+    </style>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <nav aria-label="Navigazione principale">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="bio.html">Bio</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contatti.html">Contatti</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero" aria-label="Introduzione">
+        <h1 style="margin:0;">Ciao, sono <span style="white-space:nowrap;">[Nome Cognome]</span>.</h1>
+        <p style="margin:0;">
+          Questo è il mio portfolio: qui trovi una breve bio, una selezione di lavori e i contatti.
+        </p>
+      </section>
+
+      <section aria-label="Accesso rapido" class="grid">
+        <article class="card">
+          <h2 style="margin:0 0 6px;">Bio</h2>
+          <p style="margin:0 0 10px;">Profilo, interessi e competenze principali.</p>
+          <a href="bio.html">Vai alla bio →</a>
+        </article>
+        <article class="card">
+          <h2 style="margin:0 0 6px;">Portfolio</h2>
+          <p style="margin:0 0 10px;">I lavori selezionati con descrizione e dettagli.</p>
+          <a href="portfolio.html">Vedi i lavori →</a>
+        </article>
+        <article class="card">
+          <h2 style="margin:0 0 6px;">Contatti</h2>
+          <p style="margin:0 0 10px;">Email e canali social.</p>
+          <a href="contatti.html">Scrivimi →</a>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <small>© <span id="year"></span> [Nome Cognome].</small>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

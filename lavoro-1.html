@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — Lavoro 1</title>
+    <meta name="description" content="Dettagli del lavoro 1." />
+    <style>
+      :root { color-scheme: light; }
+      body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.5; color: #111; background: #fff; }
+      header { border-bottom: 1px solid #eee; background: #fff; position: sticky; top: 0; }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 16px; }
+      nav { display: flex; gap: 12px; flex-wrap: wrap; }
+      nav a { text-decoration: none; color: #111; padding: 8px 10px; border-radius: 10px; }
+      nav a[aria-current="page"] { background: #111; color: #fff; }
+      main { padding: 24px 0 48px; }
+      .hero { padding: 16px; border: 1px solid #eee; border-radius: 16px; background: #fafafa; }
+      .section { margin-top: 16px; padding: 16px; border: 1px solid #eee; border-radius: 16px; }
+      .meta { color: #555; font-size: 14px; margin: 8px 0 0; }
+      .pager { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+      .pager a { text-decoration: none; color: #111; border: 1px solid #eee; border-radius: 12px; padding: 10px 12px; background: #fff; }
+      footer { border-top: 1px solid #eee; color: #555; }
+    </style>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <nav aria-label="Navigazione principale">
+          <a href="index.html">Home</a>
+          <a href="bio.html">Bio</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contatti.html">Contatti</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero" aria-label="Titolo progetto">
+        <h1 style="margin:0;">Lavoro 1 — [Titolo]</h1>
+        <p style="margin:8px 0 0;">[One-liner: di cosa tratta il progetto.]</p>
+        <p class="meta"><strong>Ruolo:</strong> [Ruolo] · <strong>Anno:</strong> [2026] · <strong>Strumenti:</strong> [Strumenti]</p>
+      </section>
+
+      <section class="section" aria-label="Obiettivo">
+        <h2 style="margin:0 0 8px;">Obiettivo</h2>
+        <p style="margin:0;">[Quale problema/necessità doveva risolvere il progetto?]</p>
+      </section>
+
+      <section class="section" aria-label="Processo">
+        <h2 style="margin:0 0 8px;">Processo</h2>
+        <ul style="margin:0; padding-left:18px;">
+          <li>[Ricerca / briefing / requisiti]</li>
+          <li>[Ideazione / prototipazione]</li>
+          <li>[Sviluppo / produzione / iterazioni]</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-label="Risultato">
+        <h2 style="margin:0 0 8px;">Risultato</h2>
+        <p style="margin:0;">[Cosa hai consegnato e quale impatto ha avuto.]</p>
+      </section>
+
+      <div class="pager" aria-label="Navigazione lavori">
+        <a href="portfolio.html">← Torna al portfolio</a>
+        <a href="lavoro-2.html">Prossimo: Lavoro 2 →</a>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <small>© <span id="year"></span> [Nome Cognome].</small>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
